@@ -5,5 +5,5 @@ Account bootstrap
 “Регион eu-north-1”
 “Budget $10”
 “Готов к VPC”
-![Uploading image.png…]()
+
 
